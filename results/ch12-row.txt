@@ -1,0 +1,7 @@
+1 km: 905 m high, climb 5
+2 km: 960 m high, climb 30
+3 km: 1020 m high, climb 40
+4 km: 980 m high, climb 20
+5 km: 1060 m high, climb 32
+6 km: 1080 m high, climb 30
+7 km: 1040 m high, climb 20

@@ -1,0 +1,6 @@
+column 200, row 30: miss 10.3
+column 80, row 70: miss 7.5
+column 180, row 180: miss 10.2
+column 190, row 200: miss 8.8
+column 100, row 220: miss 9.9
+We tried 840 spots.

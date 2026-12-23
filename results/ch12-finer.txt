@@ -1,0 +1,5 @@
+column 198, row 26: miss 5.3
+column 79, row 76: miss 7.4
+column 185, row 190: miss 4.8
+column 188, row 195: miss 1.0
+column 100, row 220: miss 9.9
