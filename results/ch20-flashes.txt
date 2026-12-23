@@ -1,0 +1,4 @@
+flash at beat 33, that's 1.32 seconds
+flash at beat 103, that's 4.12 seconds
+flash at beat 155, that's 6.20 seconds
+flash at beat 248, that's 9.92 seconds

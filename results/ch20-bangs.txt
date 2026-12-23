@@ -1,0 +1,4 @@
+bang at beat 26, that's 1.04 seconds
+bang at beat 94, that's 3.76 seconds
+bang at beat 164, that's 6.56 seconds
+bang at beat 216, that's 8.64 seconds

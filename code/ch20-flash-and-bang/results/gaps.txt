@@ -1,0 +1,3 @@
+gap of 9 beats: 1 of 4 flashes, 123 metres
+gap of 61 beats: 3 of 4 flashes, 837 metres
+gap of 113 beats: 1 of 4 flashes, 1550 metres

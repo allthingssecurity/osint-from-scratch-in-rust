@@ -1,0 +1,6 @@
+picture 30: 19
+picture 31: 19
+picture 32: 19
+picture 33: 62
+picture 34: 63
+picture 35: 21

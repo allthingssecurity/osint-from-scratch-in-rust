@@ -1,0 +1,4 @@
+[package]
+name = "flash-and-bang"
+version = "0.1.0"
+edition = "2021"
