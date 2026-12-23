@@ -1,0 +1,8 @@
+before
+  dot (355, 66): red 146, green 137, blue 117: B
+  dot (235, 66): red 59, green 68, blue 47: G
+  dot (255, 66): red 31, green 59, blue 33: G
+after
+  dot (355, 66): red 111, green 87, blue 53: B
+  dot (235, 66): red 21, green 58, blue 18: G
+  dot (255, 66): red 7, green 8, blue 4: D

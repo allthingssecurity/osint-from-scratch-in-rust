@@ -1,0 +1,3 @@
+In the lake: 385 squares, 178 less bare, 0 more bare
+Outside: 698 squares, 217 less bare, 0 more bare
+Done. The new picture is marked.bmp.

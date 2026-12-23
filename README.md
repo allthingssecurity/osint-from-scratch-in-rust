@@ -27,10 +27,23 @@ It should print `Hello, Anu. Rust is ready.` Then go to the next folder and foll
 | `ch07` | find the same picture again in a box of others |
 | `ch08` | find a piece that was copied inside a picture |
 | `ch09` | see what changes when a picture is saved again, and why that misleads |
+| `ch10` | find the lake that has all the things in a picture close by |
+| `ch11` | tell the time from the length of a shadow |
+| `ch12` | find the spot from a line of hills |
+| `ch13` | ask the weather record about one day |
+| `ch14` | compare two satellite pictures of one lake |
 
-More chapters will follow: places, sounds, videos and the bigger world.
+More chapters will follow: sounds, videos and the bigger world.
 
-The pictures are drawings made for the book, not photos.
+The pictures in chapters 1 to 13 are drawings made for the book, not photos. The satellite pictures in chapter 14 are true ones.
+The maps, the heights of the hills and the weather are true data too.
+
+## Where the data comes from
+
+- Maps (chapters 10 and 14): © OpenStreetMap contributors, Overture Maps Foundation. Our small extracts are shared under the ODbL, https://opendatacommons.org/licenses/odbl/
+- Satellite pictures (chapter 14): contains modified Copernicus Sentinel data 2026.
+- Heights (chapter 12): Copernicus WorldDEM-30. The full notice is in the README of that chapter.
+- Weather (chapter 13): NOAA, Global Historical Climatology Network Daily. NOAA has nothing to do with this book.
 
 ## How it is laid out
 
@@ -38,4 +51,4 @@ The pictures are drawings made for the book, not photos.
 - `code/tools`: the scripts that drew the pictures. You don't need them to run the tools.
 - `results`: what each program printed on the author's Mac.
 
-The code is under the MIT licence.
+The code is under the MIT licence. The data files have their own rules, as said above.

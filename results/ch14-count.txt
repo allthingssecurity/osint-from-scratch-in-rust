@@ -1,0 +1,4 @@
+before: 0 dark, 11334 green, 20197 bare or dry
+  of 100 dots: 0 dark, 36 green, 64 bare or dry
+after: 2190 dark, 24754 green, 4587 bare or dry
+  of 100 dots: 7 dark, 79 green, 15 bare or dry
