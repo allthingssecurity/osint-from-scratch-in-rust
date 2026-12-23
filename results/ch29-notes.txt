@@ -1,0 +1,3 @@
+photo.jpg: 12.9971 N, 77.6662 E
+photo.jpg: taken 2026:12:31 14:36:00
+photo-2.jpg: there are no notes in this file.

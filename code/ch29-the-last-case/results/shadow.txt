@@ -1,0 +1,10 @@
+the shadow is 2.27 m long
+10:00 sun 39.8, shadow 2.40 m, to the west
+10:05 sun 40.7, shadow 2.33 m, to the west
+10:10 sun 41.5, shadow 2.26 m, to the west
+10:15 sun 42.3, shadow 2.20 m, to the west
+10:20 sun 43.1, shadow 2.14 m, to the west
+14:25 sun 43.1, shadow 2.14 m, to the east
+14:30 sun 42.3, shadow 2.20 m, to the east
+14:35 sun 41.5, shadow 2.26 m, to the east
+14:40 sun 40.6, shadow 2.33 m, to the east

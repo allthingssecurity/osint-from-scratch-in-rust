@@ -1,0 +1,31 @@
+REPORT                                   Day:
+
+THE CLAIM
+What does the message say? One line for each claim.
+
+
+WHAT WE HAVE
+Each file, where it came from, and its fingerprint.
+
+
+WHAT WE DID
+Each tool, and what it said. Also the tools that found nothing.
+
+
+SURE
+What did we see or count ourselves?
+
+
+LIKELY
+What fits? How many sources are behind it?
+
+
+WE DON'T KNOW
+What is still open? What would prove us wrong?
+
+
+DO IT AGAIN
+What does somebody else need, to get the same answers?
+
+
+Before you send it: is there a person in it who doesn't have to be there? Can a wrong sentence hurt somebody? Take it out.

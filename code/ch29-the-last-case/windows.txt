@@ -1,0 +1,4 @@
+the message,1425,1435
+the notes of the video,1432,1432
+the notes of the photo,0,1436
+the shadow in the photo,0,1445

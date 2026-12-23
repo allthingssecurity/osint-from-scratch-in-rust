@@ -44,11 +44,12 @@ It should print `Hello, Anu. Rust is ready.` Then go to the next folder and foll
 | `ch24` | find out how old a website is and where its text comes from |
 | `ch25` | check your own website, and only your own |
 | `ch26` | follow a chain of companies to the top |
-
-More chapters will follow: the last case.
+| `ch27` | find the time that fits all clues, and count your sources |
+| `ch28` | count how much a clue is worth |
+| `ch29` | the last case: a photo, a video and a sound, checked with tools from the whole book |
 
 The pictures in chapters 1 to 13 are drawings made for the book, not photos. The satellite pictures in chapter 14 are true ones.
-The sounds and videos in chapters 15 to 21 are made by our own scripts. Turn the volume down before you play them.
+The sounds and videos in chapters 15 to 22 and 29 are made by our own scripts, and the pier in chapter 29 is invented. Turn the volume down before you play them.
 The maps, the heights of the hills and the weather are true data too.
 
 ## Where the data comes from

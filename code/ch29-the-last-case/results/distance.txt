@@ -1,0 +1,7 @@
+gap of 5 beats: 4 of 4 splashes, 69 metres
+gap of 28 beats: 1 of 4 splashes, 384 metres
+gap of 44 beats: 1 of 4 splashes, 604 metres
+gap of 53 beats: 1 of 4 splashes, 727 metres
+gap of 76 beats: 1 of 4 splashes, 1043 metres
+gap of 92 beats: 1 of 4 splashes, 1262 metres
+gap of 115 beats: 1 of 4 splashes, 1578 metres

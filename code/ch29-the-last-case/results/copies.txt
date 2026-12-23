@@ -1,0 +1,7 @@
+evidence/photo-2: 2 of 64 differ
+box/box-1: 30 of 64 differ
+box/box-2: 28 of 64 differ
+box/box-3: 22 of 64 differ
+box/box-4: 10 of 64 differ
+box/box-5: 32 of 64 differ
+box/box-6: 41 of 64 differ
