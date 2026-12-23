@@ -1,0 +1,4 @@
+[package]
+name = "read-the-place"
+version = "0.1.0"
+edition = "2021"

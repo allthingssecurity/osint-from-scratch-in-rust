@@ -1,0 +1,12 @@
+Everything within 900 metres:
+Railway: 4 left. Tower too: 2 left. Station too: 0 left.
+Everything within 1000 metres:
+  Benniganahalli Lake
+Railway: 4 left. Tower too: 3 left. Station too: 1 left.
+Everything within 1100 metres:
+  Benniganahalli Lake
+  Kadiranpalaya Kere
+Railway: 5 left. Tower too: 5 left. Station too: 2 left.
+Railway 500, tower 1500, station 1000:
+  Benniganahalli Lake
+Railway: 2 left. Tower too: 2 left. Station too: 1 left.

@@ -1,0 +1,5 @@
+lake,12.9971,77.6662,Benniganahalli Lake
+station,12.9965,77.6685,Benniganahalli
+tower,12.9962,77.6573,Sadananda Nagar Water Tank
+rail,12.9978,77.6644,railway line
+rail,12.9982,77.6652,railway line

@@ -1,0 +1,13 @@
+Agara Lake: rail 6823, tower 1018, station 2335
+B Channasandra Lake: rail 228, tower 487, station 1319
+Bellandur Lake: rail 4922, tower 1541, station 4924
+Benniganahalli Lake: rail 163, tower 966, station 257
+Byrasandra Lake: rail 5571, tower 663, station 528
+Byrasandra Lake: rail 1463, tower 723, station 1714
+Byrasandra Melina Kere: rail 1390, tower 700, station 1344
+Iblur Lake: rail 4165, tower 1342, station 5031
+Kadiranpalaya Kere: rail 1005, tower 993, station 692
+Kaggadasapura Lake: rail 741, tower 1040, station 1782
+Lalbagh Tank: rail 3420, tower 1133, station 424
+Palace Grounds Lake: rail 709, tower 756, station 2119
+Ulsoor Lake: rail 1605, tower 762, station 1040
