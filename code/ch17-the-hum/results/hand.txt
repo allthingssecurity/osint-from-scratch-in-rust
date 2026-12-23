@@ -1,0 +1,9 @@
+start at 0: miss 0.20
+start at 1: miss 0.20
+start at 2: miss 0.12
+start at 3: miss 0.02
+start at 4: miss 0.16
+start at 5: miss 0.24
+start at 6: miss 0.18
+start at 7: miss 0.20
+The best place is 3.

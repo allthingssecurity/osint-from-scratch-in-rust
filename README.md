@@ -32,10 +32,14 @@ It should print `Hello, Anu. Rust is ready.` Then go to the next folder and foll
 | `ch12` | find the spot from a line of hills |
 | `ch13` | ask the weather record about one day |
 | `ch14` | compare two satellite pictures of one lake |
+| `ch15` | turn a sound into a picture |
+| `ch16` | find out if a sound is a piece of an old recording |
+| `ch17` | find the time of a recording from the hum of the power lines |
 
-More chapters will follow: sounds, videos and the bigger world.
+More chapters will follow: videos and the bigger world.
 
 The pictures in chapters 1 to 13 are drawings made for the book, not photos. The satellite pictures in chapter 14 are true ones.
+The sounds in chapters 15 to 17 are made by our own scripts. Turn the volume down before you play them.
 The maps, the heights of the hills and the weather are true data too.
 
 ## Where the data comes from
@@ -43,6 +47,7 @@ The maps, the heights of the hills and the weather are true data too.
 - Maps (chapters 10 and 14): © OpenStreetMap contributors, Overture Maps Foundation. Our small extracts are shared under the ODbL, https://opendatacommons.org/licenses/odbl/
 - Satellite pictures (chapter 14): contains modified Copernicus Sentinel data 2026.
 - Heights (chapter 12): Copernicus WorldDEM-30. The full notice is in the README of that chapter.
+- The British power grid (chapter 17): Supported by National Energy SO Open Data. NESO has nothing to do with this book.
 - Weather (chapter 13): NOAA, Global Historical Climatology Network Daily. NOAA has nothing to do with this book.
 
 ## How it is laid out

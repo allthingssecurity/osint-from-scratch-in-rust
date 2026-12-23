@@ -1,0 +1,3 @@
+17 numbers: best place 20:12:55, miss 0.0026
+12 numbers: best place 20:13:00, miss 0.0024
+6 numbers: best place 19:10:12, miss 0.0022
