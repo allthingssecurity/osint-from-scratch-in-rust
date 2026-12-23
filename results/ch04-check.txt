@@ -1,0 +1,5 @@
+photos/tree.jpg: 12.9763 N, 77.5929 E
+photos/tree-backwards.jpg: 12.9763 N, 77.5929 E
+photos/tree-no-spot.jpg: there are notes, but they don't say where.
+photos/tree-sent.jpg: there are no notes in this file.
+photos/tree-cut.jpg: the numbers for the spot are broken.
