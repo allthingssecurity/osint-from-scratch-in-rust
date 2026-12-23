@@ -1,0 +1,6 @@
+open:   index.html
+closed: nothing.html
+open:   photos/nest.jpg
+closed: notes.txt
+closed: index.html.bak
+closed: photos/
