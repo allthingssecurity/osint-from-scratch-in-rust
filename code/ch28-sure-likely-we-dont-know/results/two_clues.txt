@@ -1,0 +1,2 @@
+the dog barks: 9 of 27, that's 33 percent
+and the gate squeaks: 6 of 9, that's 66 percent

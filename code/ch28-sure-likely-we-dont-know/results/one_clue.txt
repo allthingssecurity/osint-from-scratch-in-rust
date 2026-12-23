@@ -1,0 +1,3 @@
+before we look: 300 of 1000, that's 30 percent
+our tool says yes: 240 of 247, that's 97 percent
+three exclamation marks: 180 of 600, that's 30 percent
