@@ -1,0 +1,4 @@
+The file has 720054 bytes.
+The dots start at place 54.
+One row has 600 dots.
+There are 400 rows.

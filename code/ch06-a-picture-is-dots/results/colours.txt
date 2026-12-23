@@ -1,0 +1,2 @@
+dot (1, 1): red 200, green 60, blue 40
+dot (296, 120): red 242, green 236, blue 202

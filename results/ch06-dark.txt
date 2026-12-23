@@ -1,0 +1,6 @@
+Right corner:
+dot (500, 370): red 4, green 5, blue 3
+dot (440, 295): red 9, green 8, blue 6
+Left corner:
+dot (60, 300): red 0, green 0, blue 0
+dot (120, 370): red 0, green 0, blue 0
