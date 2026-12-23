@@ -24,7 +24,7 @@ What the programs printed for the book is in the folder `results`.
 All four are like the ones in chapter 20: 250 grey pictures of 80 x 45 dots, and a sound with 8000 numbers a second. Turn the volume down before you play the sounds.
 
 - `videos/message.grey` and `videos/message.wav`: the message, from camera 1.
-- `videos/second.grey` and `videos/second.wav`: the video from camera 2. A small light crosses the sky between 5.0 and 7.1 seconds.
+- `videos/second.grey` and `videos/second.wav`: the video from camera 2. A small light crosses the sky slowly, from 5.0 seconds on.
 
 Nobody filmed this. Scripts calculated the show for a camera 850 metres away and for one 300 metres away. The map with the lake is made up too.
 The script is `make-ch21-video.py` in `code/tools`. You don't need it to run the programs.

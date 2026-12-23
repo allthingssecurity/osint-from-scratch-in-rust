@@ -13,4 +13,4 @@ def load(name):
 strip, video = load("make-ch20-figures").strip, load("make-ch21-video")
 message, second = video.scene.frames(3, 10, width=640), video.second(640)
 strip([(message[107], "The message"), (second[62], "The second video")], "fig-21-1-both.jpg")
-strip([(second[n], words) for n, words in ((140, "5.6 seconds"), (155, "6.2 seconds"), (170, "6.8 seconds"))], "fig-21-6-light.jpg", 420, 3)
+strip([(second[n], words) for n, words in ((140, "5.6 seconds"), (158, "6.3 seconds"), (175, "7.0 seconds"))], "fig-21-6-light.jpg", 420, 3)
