@@ -1,0 +1,4 @@
+message: miss 0.0, at 3.0 seconds
+paler: miss 0.3, at 3.0 seconds
+strip: miss 14.0, at 3.0 seconds
+mirrored: miss 4.0, at 3.0 seconds

@@ -1,0 +1,5 @@
+start at 0: miss 2.5
+start at 1: miss 1.5
+start at 2: miss 0.5
+start at 3: miss 1.5
+The best place is 2.
