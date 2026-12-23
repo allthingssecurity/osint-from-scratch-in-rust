@@ -35,11 +35,15 @@ It should print `Hello, Anu. Rust is ready.` Then go to the next folder and foll
 | `ch15` | turn a sound into a picture |
 | `ch16` | find out if a sound is a piece of an old recording |
 | `ch17` | find the time of a recording from the hum of the power lines |
+| `ch18` | look inside a video file and read its date |
+| `ch19` | find out if a video is a piece of an old one |
+| `ch20` | measure how far away a camera was, from flash and bang |
+| `ch21` | line up two videos and find the place on a map |
 
-More chapters will follow: videos and the bigger world.
+More chapters will follow: the bigger world.
 
 The pictures in chapters 1 to 13 are drawings made for the book, not photos. The satellite pictures in chapter 14 are true ones.
-The sounds in chapters 15 to 17 are made by our own scripts. Turn the volume down before you play them.
+The sounds and videos in chapters 15 to 21 are made by our own scripts. Turn the volume down before you play them.
 The maps, the heights of the hills and the weather are true data too.
 
 ## Where the data comes from

@@ -1,0 +1,4 @@
+15 beats later, 0.60 seconds: 1 fit
+17 beats later, 0.68 seconds: 1 fit
+33 beats later, 1.32 seconds: 1 fit
+85 beats later, 3.40 seconds: 3 fit
