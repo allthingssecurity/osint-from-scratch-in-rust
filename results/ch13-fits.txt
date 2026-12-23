@@ -1,0 +1,12 @@
+4 August: dry Y, hot ? -> ?
+9 August: dry Y, hot ? -> ?
+12 August: dry ?, hot ? -> ?
+14 August: dry Y, hot Y -> Y
+15 August: dry ?, hot Y -> ?
+16 August: dry ?, hot ? -> ?
+17 August: dry ?, hot Y -> ?
+18 August: dry ?, hot Y -> ?
+19 August: dry ?, hot ? -> ?
+20 August: dry ?, hot Y -> ?
+23 August: dry ?, hot ? -> ?
+20 days are ruled out.
