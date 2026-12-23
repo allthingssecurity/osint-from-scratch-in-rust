@@ -1,0 +1,11 @@
+04:15|mymixfm.com|Earthquake of magnitude 7.5 strikes near Alaska tsunami warning issued
+06:45|oneindia.com|7.5 Magnitude Earthquake Strikes Near Alaska Tsunami Warning Issued
+
+when, world time: 2026-11-30 03:07:41
+where: 274 km ESE of Attu Station, Alaska
+north: 51.8675
+east: 176.8881
+deep, in kilometres: 10
+strength now: 7.4, reviewed
+strength at first: 7.5, automatic
+the page of the office at 03:47: A magnitude 7.4 earthquake

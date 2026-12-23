@@ -1,0 +1,6 @@
+60 percent: 12 groups
+70 percent: 17 groups
+75 percent: 18 groups
+80 percent: 18 groups
+90 percent: 19 groups
+100 percent: 20 groups
