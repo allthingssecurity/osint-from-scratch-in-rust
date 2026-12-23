@@ -1,0 +1,5 @@
+A: 3.2 hours, 10.9 before, 11.4 between, 12.5 after
+B: 4.2 hours, 11.5 before, 11.9 between, 12.7 after
+C: 4.4 hours, 9.1 before, 9.6 between, 10.3 after
+D: 3.0 hours, 18.8 before, 18.2 between, 19.7 after
+E: 3.8 hours, 9.7 before, 10.2 between, 10.8 after
