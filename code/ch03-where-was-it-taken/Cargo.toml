@@ -1,0 +1,4 @@
+[package]
+name = "where-was-it-taken"
+version = "0.1.0"
+edition = "2021"
