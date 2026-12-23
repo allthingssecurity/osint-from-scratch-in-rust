@@ -1,0 +1,6 @@
+500 swings a second: 0
+950 swings a second: 0
+1000 swings a second: 10000
+1050 swings a second: 0
+2000 swings a second: 0
+1000 again, two numbers later: 10000

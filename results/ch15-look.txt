@@ -1,0 +1,10 @@
+Numbers in one second: 8000
+Bytes after the notes: 192000
+bytes 37 9: number 2341
+bytes 116 0: number 116
+bytes 164 247: number -2140
+bytes 178 0: number 178
+bytes 254 8: number 2302
+bytes 133 1: number 389
+bytes 102 249: number -1690
+bytes 101 255: number -155
