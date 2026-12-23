@@ -1,0 +1,8 @@
+links:
+  bikes.html
+  #
+  #
+  https://sunny-lane-cycles.example/repairs.html
+pictures:
+  pictures/sunny-lane-blue-bike.jpg
+  pictures/sunny-lane-red-bike.jpg

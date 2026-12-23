@@ -1,0 +1,8 @@
+ 62  12  City Wheel Bikes is a small family shop.
+100  11  Trusted since 1998, and still in love with bicycles.
+100  28  Our workshop is behind the old cinema.
+100  18  Every bicycle is checked by hand before it leaves the shop.
+100  22  We repair brakes, chains and lamps while you wait.
+100  16  Bring your old bicycle, and we will find it a new home.
+  0  22  All bicycles cost 999 rupees, only today!
+ 25  22  Please pay first, and then we send your bicycle.
