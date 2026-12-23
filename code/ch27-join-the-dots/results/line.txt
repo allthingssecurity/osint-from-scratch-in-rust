@@ -1,0 +1,5 @@
+2024-08-01 00:00 | 2024-08-31 23:59 | somebody writes on the print
+2024-08-14 16:05 | 2024-08-14 16:05 | the picture is taken
+2026-12-23 07:52 | 2026-12-23 07:52 | a copy of the picture is saved again
+2026-12-23 08:10 | 2026-12-23 08:10 | the message comes to the class
+2026-12-24 00:00 | 2026-12-24 11:59 | the shadow is measured in the park

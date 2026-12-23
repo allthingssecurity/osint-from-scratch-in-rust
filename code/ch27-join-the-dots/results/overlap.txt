@@ -1,0 +1,2 @@
+days.txt: all fit from 20240814 to 20240814
+with-message.txt: they can't all be right: 20261223 comes after 20240814
