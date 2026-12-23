@@ -1,0 +1,9 @@
+number:       213800EQUW8VNXC86H19
+name:         JAGUAR LAND ROVER HOLDINGS LIMITED
+name before:  LAND ROVER
+country:      GB
+state:        LAPSED
+last changed: 2019-04-29
+parent:       -
+reason:       NO_KNOWN_PERSON
+next:         -

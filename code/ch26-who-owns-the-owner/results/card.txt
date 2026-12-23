@@ -1,0 +1,9 @@
+number:       213800WSGIIZCXF1P572
+name:         JAGUAR LAND ROVER LIMITED
+name before:  JAGUAR CARS LIMITED
+country:      GB
+state:        ISSUED
+last changed: 2026-08-21
+parent:       529900L73GEWN1O5NH84
+reason:       -
+next:         -

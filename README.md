@@ -39,8 +39,13 @@ It should print `Hello, Anu. Rust is ready.` Then go to the next folder and foll
 | `ch19` | find out if a video is a piece of an old one |
 | `ch20` | measure how far away a camera was, from flash and bang |
 | `ch21` | line up two videos and find the place on a map |
+| `ch22` | find the plane behind a light, and ask why ships fall silent |
+| `ch23` | count how many reports there are behind many news pages |
+| `ch24` | find out how old a website is and where its text comes from |
+| `ch25` | check your own website, and only your own |
+| `ch26` | follow a chain of companies to the top |
 
-More chapters will follow: the bigger world.
+More chapters will follow: the last case.
 
 The pictures in chapters 1 to 13 are drawings made for the book, not photos. The satellite pictures in chapter 14 are true ones.
 The sounds and videos in chapters 15 to 21 are made by our own scripts. Turn the volume down before you play them.
@@ -51,6 +56,11 @@ The maps, the heights of the hills and the weather are true data too.
 - Maps (chapters 10 and 14): © OpenStreetMap contributors, Overture Maps Foundation. Our small extracts are shared under the ODbL, https://opendatacommons.org/licenses/odbl/
 - Satellite pictures (chapter 14): contains modified Copernicus Sentinel data 2026.
 - Heights (chapter 12): Copernicus WorldDEM-30. The full notice is in the README of that chapter.
+- Planes (chapter 22): contains information from adsb.lol, made available under the Open Database License (ODbL) 1.0. The list `planes.txt` is under the same licence: https://opendatacommons.org/licenses/odbl/1-0/
+- Ships (chapter 22): NOAA, Marine Cadastre. Free of rights (CC0).
+- News (chapter 23): The GDELT Project, https://www.gdeltproject.org/
+- The earthquake (chapter 23): U.S. Geological Survey.
+- Companies (chapter 26): GLEIF. Free of rights (CC0). Asked on 23 December 2026.
 - The British power grid (chapter 17): Supported by National Energy SO Open Data. NESO has nothing to do with this book.
 - Weather (chapter 13): NOAA, Global Historical Climatology Network Daily. NOAA has nothing to do with this book.
 
