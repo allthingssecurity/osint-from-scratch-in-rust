@@ -1,0 +1,6 @@
+tree-no-lamp: 22
+from-elsewhere: 1
+bigger: 0
+mirrored: 1
+off-the-grid: 1
+saved-as-jpeg: 2

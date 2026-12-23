@@ -1,0 +1,2 @@
+tree: 179700 pairs, 5035 are the same
+tree-no-lamp: 179700 pairs, 4967 are the same

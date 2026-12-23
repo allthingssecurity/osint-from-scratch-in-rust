@@ -1,0 +1,17 @@
+tree
+  step 1: 8
+  step 2: 6
+  step 3: 5
+  step 4: 4
+  step 5: 3
+  step 6: 4
+  step 7: 5
+  step 8: 4
+  step 9: 3
+  step 10: 2
+  step 11: 1
+tree-no-lamp
+  step 1: 2
+  step 9: 1
+  step 10: 2
+  step 11: 22
