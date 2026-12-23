@@ -1,0 +1,6 @@
+start at 0: 0 agree
+start at 1: 1 agree
+start at 2: 0 agree
+start at 3: 3 agree
+start at 4: 0 agree
+The best place is 3.

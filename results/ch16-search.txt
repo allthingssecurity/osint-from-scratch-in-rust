@@ -1,0 +1,6 @@
+box 1: 25 of 300, at 7.9 seconds
+box 2: 39 of 300, at 1.7 seconds
+box 3: 31 of 300, at 0.0 seconds
+box 4: 27 of 300, at 5.6 seconds
+box 5: 110 of 300, at 4.0 seconds
+box 6: 13 of 300, at 0.0 seconds
