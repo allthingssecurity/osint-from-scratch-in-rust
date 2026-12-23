@@ -1,0 +1,12 @@
+box 1: 8
+box 2: 30
+box 3: 18
+box 4: 11
+box 5: 14
+box 6: 2  <- look at this one
+box 7: 0  <- look at this one
+box 8: 16
+box 9: 10
+box 10: 25
+box 11: 43
+box 12: 16

@@ -1,0 +1,6 @@
+smaller: 0 of 64 differ
+brighter: 0 of 64 differ
+poor: 0 of 64 differ
+cut-a-little: 1 of 64 differ
+cut-a-lot: 7 of 64 differ
+mirror: 4 of 64 differ
