@@ -1,0 +1,4 @@
+place 0: ftyp, 32 bytes
+place 32: free, 8 bytes
+place 40: mdat, 100419 bytes
+place 100459: moov, 5535 bytes

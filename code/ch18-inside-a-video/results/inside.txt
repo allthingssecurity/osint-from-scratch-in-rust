@@ -1,0 +1,4 @@
+place 100467: mvhd, 108 bytes
+place 100575: trak, 4153 bytes
+place 104728: trak, 1205 bytes
+place 105933: udta, 61 bytes

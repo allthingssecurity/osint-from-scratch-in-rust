@@ -1,0 +1,3 @@
+target
+pictures/*.bmp
+!pictures/paper.bmp
