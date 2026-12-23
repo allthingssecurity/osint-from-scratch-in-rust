@@ -1,0 +1,4 @@
+Done: photos/change-75.bmp
+Done: photos/change-90.bmp
+Done: photos/change-twin.bmp
+Done: photos/change-sent.bmp

@@ -1,0 +1,10 @@
+board-again-60: board 14189, lamp 4908, tree 2745, sky 480
+board-again-75: board 12394, lamp 0, tree 0, sky 0
+board-again-85: board 9592, lamp 1956, tree 1058, sky 180
+board-again-90: board 4787, lamp 1792, tree 974, sky 60
+board-again-95: board 3076, lamp 816, tree 547, sky 0
+
+twin-again-75: board 915, lamp 0, tree 0, sky 0
+twin-again-90: board 2516, lamp 1792, tree 974, sky 60
+
+sent-again-75: board 873, lamp 0, tree 0, sky 0
