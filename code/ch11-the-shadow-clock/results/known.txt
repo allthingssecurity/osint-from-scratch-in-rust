@@ -1,0 +1,5 @@
+Shadow of 1 m, sun at 45: 1.00
+Shadow of 1 m, sun at 36.5: 1.35
+Right under the sun: 90.0
+30 degrees away: 60.0
+90 degrees away: 0.0

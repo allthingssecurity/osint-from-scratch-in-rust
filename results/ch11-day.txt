@@ -1,0 +1,11 @@
+07:00 sun 11.6, shadow 19.56 m, to the west
+08:00 sun 25.9, shadow 8.23 m, to the west
+09:00 sun 40.4, shadow 4.71 m, to the west
+10:00 sun 54.9, shadow 2.81 m, to the west
+11:00 sun 69.4, shadow 1.50 m, to the west
+12:00 sun 83.9, shadow 0.43 m, to the west
+13:00 sun 81.3, shadow 0.61 m, to the east
+14:00 sun 66.8, shadow 1.71 m, to the east
+15:00 sun 52.3, shadow 3.10 m, to the east
+16:00 sun 37.8, shadow 5.16 m, to the east
+17:00 sun 23.3, shadow 9.27 m, to the east
