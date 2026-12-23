@@ -1,7 +1,7 @@
 """Chapter 10's picture: a drawing of a lake, a train, a metro station and a water tower, from the same walk as evening.bmp.
     python3 code/tools/make-ch10-picture.py       # from the book's folder; needs rsvg-convert
 We drew it with the map beside us: from the east end of the lake, looking west, the metro is on the left (south), the railway on the right
-(north), a small island is in the water, and the tower is far away in front. Sizes are not to scale. It writes figures/fig-10-1-walk.png."""
+(north), a small island is in the water, and the tower is far away in front. Sizes are not to scale. It writes figures/fig-10-2-walk.png."""
 import subprocess, tempfile
 P = []
 a = P.append
@@ -41,5 +41,5 @@ a('<g transform="translate(30,196) skewY(12)"><rect x="8" width="68" height="26"
 a('<path d="M0,352 Q300,396 600,350 L600,400 L0,400 z" fill="#b8a786"/><path d="M0,346 Q300,390 600,344 L600,352 Q300,398 0,354 z" fill="#4b6a3e"/></svg>')
 t = tempfile.mkdtemp() + "/w.svg"
 open(t, "w").write("\n".join(P))
-subprocess.run(["rsvg-convert", "-w", "900", "-o", "figures/fig-10-1-walk.png", t], check=True)
-print("figures/fig-10-1-walk.png")
+subprocess.run(["rsvg-convert", "-w", "900", "-o", "figures/fig-10-2-walk.png", t], check=True)
+print("figures/fig-10-2-walk.png")
